@@ -111,4 +111,4 @@ bio-manufacturing/
 *© 2027 Bioindustrial Mechanical Technology (`생물산업기계공작법`) — Jeonbuk National University*
 
 ## 📝 변경 이력 (Changelog)
-- **2026-12-24 06:00:00** [[유동수 (Dongsoo Ryu)](mailto:ryudongsoo@jbnu.ac.kr)] init: 생물산업기계공작법 하이브리드 GitHub 저장소 골격, GitHub Classroom 키트, 1·2주차 한·영 실습 구축
+- **2026-12-24 06:02:30** [[유동수 (Dongsoo Ryu)](mailto:ryudongsoo@jbnu.ac.kr)] init: 생물산업기계공작법 하이브리드 GitHub 저장소 구축 (Classroom 키트 + 1·2주차 한·영 실습)

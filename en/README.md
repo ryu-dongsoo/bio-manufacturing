@@ -39,4 +39,4 @@
 ---
 
 ## 📝 변경 이력 (Changelog)
-- **2026-12-24 06:00:00** [[유동수 (Dongsoo Ryu)](mailto:ryudongsoo@jbnu.ac.kr)] init: English portfolio, setup guide, quiz bank, Week 1–2 bilingual labs
+- **2026-12-24 06:02:30** [[유동수 (Dongsoo Ryu)](mailto:ryudongsoo@jbnu.ac.kr)] init: 생물산업기계공작법 하이브리드 GitHub 저장소 구축 (Classroom 키트 + 1·2주차 한·영 실습)
