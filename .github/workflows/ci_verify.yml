@@ -1,0 +1,46 @@
+name: Verify Course Python Labs & Classroom Templates
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Syntax check all Python scripts
+        run: |
+          python -m py_compile ko/week1/*.py ko/week2/*.py en/week1/*.py en/week2/*.py
+          python -m py_compile classroom/week01_breakeven/*.py classroom/week01_breakeven/tests/*.py
+          python -m py_compile classroom/week02_material_matrix/*.py classroom/week02_material_matrix/tests/*.py
+
+      - name: Execute bilingual lab scripts (smoke test)
+        env:
+          MPLBACKEND: Agg
+        run: |
+          python ko/week1/lab01_breakeven_analysis.py
+          python ko/week1/lab02_dfm_checklist_scorer.py
+          python ko/week2/lab01_material_selection_matrix.py
+          python ko/week2/lab02_heat_treatment_tradeoff.py
+          python en/week1/lab01_breakeven_analysis.py
+          python en/week1/lab02_dfm_checklist_scorer.py
+          python en/week2/lab01_material_selection_matrix.py
+          python en/week2/lab02_heat_treatment_tradeoff.py
+
+      - name: Collect Classroom pytest suites
+        run: |
+          pytest --collect-only classroom/week01_breakeven/tests
+          pytest --collect-only classroom/week02_material_matrix/tests

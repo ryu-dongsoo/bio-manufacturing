@@ -1,0 +1,7 @@
+material_id,name_ko,name_en,density_g_cm3,yield_mpa,hardness_note,cost_index_relative,strength_toughness_1to5,wear_1to5,corrosion_food_1to5,lightweight_1to5,formability_1to5,cost_score_1to5,data_type
+SS275,SS275 (일반구조용강),SS275 (Structural Steel),7.85,275,HB ~130,1.0,3,2,2,1,4,5,교육용 참고 범위 (Kalpakjian 8판/KS 일반값)
+SM45C_QT,SM45C 조질 (담금질+뜨임),SM45C (Q&T),7.85,580,HRC 24-30,1.5,4,4,2,1,3,4,교육용 참고 범위 (Kalpakjian 8판/KS 일반값)
+SCM440_CARB,SCM440 침탄열처리,SCM440 (Carburized),7.85,780,표면 HRC 58-62,2.4,5,5,2,1,2,2,교육용 참고 범위 (Kalpakjian 8판/KS 일반값)
+SUS316,SUS316 (스테인리스강),SUS316 (Stainless Steel),8.00,205,HB ~150,3.2,4,3,5,1,4,2,교육용 참고 범위 (Kalpakjian 8판/KS 일반값)
+AL6061_T6,Al 6061-T6 (알루미늄 합금),Al 6061-T6,2.70,276,HB ~95,2.6,3,2,4,4,4,3,교육용 참고 범위 (Kalpakjian 8판/KS 일반값)
+POM_TPU,POM + TPU 이중사출,POM + TPU Overmolding,1.35,65,Shore/Rockwell 복합,1.8,2,3,4,5,5,4,교육용 참고 범위 (Kalpakjian 8판/KS 일반값)

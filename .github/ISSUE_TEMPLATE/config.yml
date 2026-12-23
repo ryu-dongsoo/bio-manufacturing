@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "📚 강의·실습 포트폴리오 메인 (README)"
+    url: "https://github.com/ryu-dongsoo/bio-manufacturing#readme"
+    about: "15주 진도표, 환경 설정 가이드 및 GitHub Classroom 과제 제출 안내 확인"

@@ -1,0 +1,4 @@
+process_id,process_name_ko,process_name_en,fixed_cost_krw,variable_cost_krw,typical_tolerance_mm,notes
+AM,3D 프린팅 (AM),Additive Manufacturing (AM),50000,12000,0.20,교육용 가정치 (센서 브래킷 기준 · 1주차 실습)
+CNC,CNC 절삭가공,CNC Machining,600000,4500,0.02,교육용 가정치 (센서 브래킷 기준 · 1주차 실습)
+MOLD,사출금형 성형,Injection Molding,12000000,800,0.10,교육용 가정치 (센서 브래킷 기준 · 1주차 실습)

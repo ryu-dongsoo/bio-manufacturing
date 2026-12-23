@@ -1,0 +1,53 @@
+name: "❓ 수업·실습 질문 (Q&A)"
+description: "실습 코드 오류, 설치 문제, 강의 개념 질문을 남깁니다 (공개 게시판 — 개인 과제 정답 코드 전체 업로드 금지)"
+title: "[Q&A][WeekXX] 질문 요약"
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        공개 Q&A 게시판입니다. **개인 채점 과제(GitHub Classroom)의 완성 답안 코드 전체**는 올리지 말고, 오류가 나는 최소 구간과 에러 메시지만 공유해 주세요.
+  - type: dropdown
+    id: week
+    attributes:
+      label: "관련 주차"
+      options:
+        - "환경 설정 (Setup)"
+        - "Week 01 - 스마트 제조 & DFM"
+        - "Week 02 - 공업재료 & 열처리"
+        - "Week 03 - 정밀측정 & GD&T"
+        - "Week 04~07 - 주조·성형·적층"
+        - "Week 09~12 - 절삭·CNC·특수가공"
+        - "Week 13~14 - 용접·스마트제조·캡스톤"
+        - "기타"
+    validations:
+      required: true
+  - type: input
+    id: student_id
+    attributes:
+      label: "학번 (선택 — 익명 질문 시 생략 가능)"
+      placeholder: "예: 202412345"
+    validations:
+      required: false
+  - type: textarea
+    id: question
+    attributes:
+      label: "질문 내용"
+      placeholder: "어떤 개념 또는 실습 단계에서 막혔는지 구체적으로 적어 주세요."
+    validations:
+      required: true
+  - type: textarea
+    id: error_log
+    attributes:
+      label: "오류 메시지 / 스크린샷 (해당 시)"
+      placeholder: "터미널 오류 문구 또는 이미지 드래그 앤 드롭"
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: tried
+    attributes:
+      label: "직접 시도해 본 해결 방법"
+      placeholder: "예: 패키지 재설치, AI 디버깅 질의 결과 및 확인 내용"
+    validations:
+      required: true
