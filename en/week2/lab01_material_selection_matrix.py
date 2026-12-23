@@ -35,7 +35,7 @@ def main() -> None:
             "weights": np.array([0.30, 0.35, 0.05, 0.15, 0.15]),
             "mask": df["yield_mpa"] >= 250,
         },
-        "Fruit Pre-Tray": {
+        "Seed Metering Disc": {
             "cols": ["strength_toughness_1to5", "corrosion_food_1to5", "lightweight_1to5", "formability_1to5", "cost_score_1to5"],
             "labels": ["Strength", "Corrosion/\nHygiene", "Lightweight", "Formability", "Cost Score"],
             "weights": np.array([0.15, 0.20, 0.25, 0.25, 0.15]),

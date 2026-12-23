@@ -27,7 +27,7 @@ def main() -> None:
     criteria = ["Q1. Simplicity", "Q2. Tolerances", "Q3. Process Fit", "Q4. Inspectability", "Q5. Safety/Eco"]
     parts = {
         "Sensor Bracket (AM 10)": [4.5, 4.0, 5.0, 3.5, 4.0],
-        "Fruit Pre-Tray (Mold 5k)": [4.0, 4.0, 4.5, 4.5, 4.5],
+        "Seed Metering Disc (Mold 5k)": [4.0, 4.0, 4.5, 4.5, 4.5],
         "Drive Shaft (CNC 200)": [5.0, 3.5, 4.0, 5.0, 3.5],
     }
     colors = ["#0052A5", "#0d9488", "#64748b"]

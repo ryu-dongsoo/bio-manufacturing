@@ -4,7 +4,7 @@
 
 ## 실습 구성
 1. **`lab01_breakeven_analysis.py`**: `assets/process_cost_params.csv`를 읽어 `AM`·`CNC`·`MOLD` 단위 원가 곡선 및 손익분기점(`Q_BE1 ≈ 73.3`, `Q_BE2 ≈ 3,081.1`) 계산·시각화
-2. **`lab02_dfm_checklist_scorer.py`**: 생물산업기계 부품 3종(센서 브래킷·프리트레이·구동축)의 DFM 5문항 정량 점수 비교
+2. **`lab02_dfm_checklist_scorer.py`**: 생물산업기계 부품 3종(센서 브래킷·정밀 파종기 배종판·구동축)의 DFM 5문항 정량 점수 비교
 
 ## 실행 방법
 ```bash

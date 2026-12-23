@@ -37,7 +37,7 @@ def main() -> None:
             "weights": np.array([0.30, 0.35, 0.05, 0.15, 0.15]),
             "mask": df["yield_mpa"] >= 250,  # 토양·돌 충격 금속 강도 제약
         },
-        "과실 선별 프리트레이": {
+        "정밀 파종기 배종판": {
             "cols": ["strength_toughness_1to5", "corrosion_food_1to5", "lightweight_1to5", "formability_1to5", "cost_score_1to5"],
             "labels": ["강도/완충", "내식/위생", "경량성", "성형성", "원가경쟁력"],
             "weights": np.array([0.15, 0.20, 0.25, 0.25, 0.15]),
