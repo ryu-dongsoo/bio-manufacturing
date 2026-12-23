@@ -30,7 +30,7 @@ flowchart LR
 
 | 주차 | 모듈 | 주제 | 실습 · 폴더 |
 | :---: | :---: | :--- | :--- |
-| **Week 01** | Module 1 | 2027 스마트 제조 패러다임 & 안전·DFM 랩 | [`ko/week1/`](./ko/week1/) |
+| **Week 01** | Module 1 | 2027 스마트 제조 설계 체계 & 안전·DFM 랩 | [`ko/week1/`](./ko/week1/) |
 | **Week 02** | Module 1 | 공업재료와 열처리·표면처리 | [`ko/week2/`](./ko/week2/) |
 | **Week 03** | Module 1 | 정밀 측정 · GD&T 기하공차 · 3D 광학스캔 | 순차 공개 예정 |
 | **Week 04** | Module 2 | 주조(Casting) 공정 & 응고 역학 | 순차 공개 예정 |
@@ -56,7 +56,7 @@ flowchart LR
 
 | Week | Module | Topic | Lab Folder |
 | :---: | :---: | :--- | :--- |
-| **Week 01** | Module 1 | 2027 Smart Manufacturing Paradigm, Safety & DFM Lab | [`en/week1/`](./en/week1/) |
+| **Week 01** | Module 1 | 2027 Manufacturing Fundamentals, Safety & DFM Lab | [`en/week1/`](./en/week1/) |
 | **Week 02** | Module 1 | Engineering Materials, Heat & Surface Treatment | [`en/week2/`](./en/week2/) |
 | **Week 03–07** | M1–M2 | Metrology/GD&T, Casting, Bulk/Sheet Forming, Injection, AM/DfAM | Coming soon |
 | **Week 08** | — | Midterm Exam & Capstone Kick-off | — |

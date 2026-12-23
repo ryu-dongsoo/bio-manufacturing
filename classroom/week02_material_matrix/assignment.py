@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-[GitHub Classroom Starter] Week 02 — 재료 선정 가중합 매트릭스 과제
+[GitHub Classroom Starter] Week 02 — 재료 선정 가중합 비교표 과제
 
 지시사항:
 - 아래 3개 함수의 TODO 부분을 완성하세요.

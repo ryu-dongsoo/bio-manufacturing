@@ -8,7 +8,7 @@
 # =============================================================================
 
 """
-2주차 실습 01: 생물산업기계 부품별 재료 선정 가중합 매트릭스 및 5축 레이더 차트
+2주차 실습 01: 생물산업기계 부품별 재료 선정 가중합 비교표 및 5축 레이더 차트
 - Ashby 4단계 원칙 반영: 강도·식품안전 필수 제약(Constraint) 필터링 후 가중합 평가
 """
 
@@ -105,7 +105,7 @@ def main() -> None:
     ax2.spines["top"].set_visible(False)
     ax2.spines["right"].set_visible(False)
 
-    fig.suptitle("생물산업기계 부품별 재료 선정 매트릭스 결과 (교육용 기준 물성표)", fontsize=13.5, fontweight="bold", color="#0f172a", y=0.98)
+    fig.suptitle("생물산업기계 부품별 재료 선정 비교표 결과 (교육용 기준 물성표)", fontsize=13.5, fontweight="bold", color="#0f172a", y=0.98)
     fig.tight_layout(rect=[0, 0.08, 1, 0.93])
     fig.savefig(OUT_PNG, dpi=180, facecolor="#FFFFFF")
     plt.close(fig)

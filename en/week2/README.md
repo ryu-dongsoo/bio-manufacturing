@@ -1,4 +1,4 @@
-# Week 02 Lab: Material Selection Matrix & Heat-Treatment Trade-off
+# Week 02 Lab: Material Selection Table & Heat-Treatment Trade-off
 
 [🔙 English Main](../README.md) | [🇰🇷 한국어](../../ko/week2/README.md)
 

@@ -7,7 +7,7 @@
 # =============================================================================
 
 """
-Week 02 Lab 01: Weighted Material Selection Matrix & 5-Axis Radar Chart
+Week 02 Lab 01: Weighted Material Selection Table & 5-Axis Radar Chart
 - Applies Ashby-style constraint screening before weighted scoring.
 """
 
@@ -102,7 +102,7 @@ def main() -> None:
     ax2.spines["top"].set_visible(False)
     ax2.spines["right"].set_visible(False)
 
-    fig.suptitle("Biosystems Machinery Material Selection Matrix (Educational DB)", fontsize=13.5, fontweight="bold", color="#0f172a", y=0.98)
+    fig.suptitle("Biosystems Machinery Material Selection Table (Educational DB)", fontsize=13.5, fontweight="bold", color="#0f172a", y=0.98)
     fig.tight_layout(rect=[0, 0.08, 1, 0.93])
     fig.savefig(OUT_PNG, dpi=180, facecolor="#FFFFFF")
     plt.close(fig)
