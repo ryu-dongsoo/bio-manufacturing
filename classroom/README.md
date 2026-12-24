@@ -29,8 +29,7 @@
    - Starter code: 해당 주차 템플릿 저장소 선택
 2. **Autograding test 추가 (`Run command`)**:
    - Setup command: `pip install pytest numpy`
-   - Test command (`Week 01`): `pytest tests/test_week01.py -q`
-   - Test command (`Week 02`): `pytest tests/test_week02.py -q`
+   - Test command (`Week 01`~`Week 07`): `pytest tests/test_week0X.py -q` (각 폴더명 기준)
    - Points: `10` (보고서·AI 검증 메모는 별도 정성 평가)
 3. 생성된 **초대 링크(Invite Link)**를 전북대 LMS 공지사항 또는 각 주차 `README.md`에 배포
 
@@ -49,3 +48,8 @@
 | :--- | :---: | :--- |
 | [`week01_breakeven/`](./week01_breakeven/) | 1주차 | `unit_cost`, `breakeven_qty`, `best_process` (AM·CNC·MOLD 손익분기) |
 | [`week02_material_matrix/`](./week02_material_matrix/) | 2주차 | 가중치 합 검증(`ValueError`), 역방향 정규화(`1~5점`), 가중합 1위 선정 |
+| [`week03_tolerance_spc/`](./week03_tolerance_spc/) | 3주차 | `worst_case_band`, `rss_band`, `process_capability` (`Cp`/`Cpk`) |
+| [`week04_casting_riser/`](./week04_casting_riser/) | 4주차 | `chvorinov_time`, `cylinder_riser_diameter`, `casting_yield` |
+| [`week05_bulk_forming/`](./week05_bulk_forming/) | 5주차 | `true_strain`, `slab_forging_factor`, `max_rolling_draft`, `extrusion_pressure_mpa` |
+| [`week06_sheet_injection/`](./week06_sheet_injection/) | 6주차 | `bend_allowance`, `flat_pattern_length`, `clamping_force_ton` |
+| [`week07_am_dfam/`](./week07_am_dfam/) | 7주차 | `pbf_energy_density`, `am_unit_cost`, `dfam_audit_pass` |

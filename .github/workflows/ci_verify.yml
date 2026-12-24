@@ -23,24 +23,22 @@ jobs:
 
       - name: Syntax check all Python scripts
         run: |
-          python -m py_compile ko/week1/*.py ko/week2/*.py en/week1/*.py en/week2/*.py
-          python -m py_compile classroom/week01_breakeven/*.py classroom/week01_breakeven/tests/*.py
-          python -m py_compile classroom/week02_material_matrix/*.py classroom/week02_material_matrix/tests/*.py
+          python -m py_compile ko/week1/*.py ko/week2/*.py ko/week3/*.py ko/week4/*.py ko/week5/*.py ko/week6/*.py ko/week7/*.py
+          python -m py_compile en/week1/*.py en/week2/*.py en/week3/*.py en/week4/*.py en/week5/*.py en/week6/*.py en/week7/*.py
+          python -m py_compile classroom/week*/*.py classroom/week*/tests/*.py
 
       - name: Execute bilingual lab scripts (smoke test)
         env:
           MPLBACKEND: Agg
         run: |
-          python ko/week1/lab01_breakeven_analysis.py
-          python ko/week1/lab02_dfm_checklist_scorer.py
-          python ko/week2/lab01_material_selection_matrix.py
-          python ko/week2/lab02_heat_treatment_tradeoff.py
-          python en/week1/lab01_breakeven_analysis.py
-          python en/week1/lab02_dfm_checklist_scorer.py
-          python en/week2/lab01_material_selection_matrix.py
-          python en/week2/lab02_heat_treatment_tradeoff.py
+          for w in 1 2 3 4 5 6 7; do
+            for s in ko/week${w}/lab*.py en/week${w}/lab*.py; do
+              python "$s"
+            done
+          done
 
       - name: Collect Classroom pytest suites
         run: |
-          pytest --collect-only classroom/week01_breakeven/tests
-          pytest --collect-only classroom/week02_material_matrix/tests
+          for d in classroom/week*/tests; do
+            pytest --collect-only "$d"
+          done

@@ -32,11 +32,11 @@ flowchart LR
 | :---: | :---: | :--- | :--- |
 | **Week 01** | Module 1 | 2027 스마트 제조 설계 체계 & 안전·DFM 랩 | [`ko/week1/`](./ko/week1/) |
 | **Week 02** | Module 1 | 공업재료와 열처리·표면처리 | [`ko/week2/`](./ko/week2/) |
-| **Week 03** | Module 1 | 정밀 측정 · GD&T 기하공차 · 3D 광학스캔 | 순차 공개 예정 |
-| **Week 04** | Module 2 | 주조(Casting) 공정 & 응고 역학 | 순차 공개 예정 |
-| **Week 05** | Module 2 | 소성가공 I — 단조 · 압연 · 압출 · 인발 | 순차 공개 예정 |
-| **Week 06** | Module 2 | 소성가공 II — 판금가공 & 플라스틱 사출성형 | 순차 공개 예정 |
-| **Week 07** | Module 2 | 적층제조 (3D 프린팅) & DfAM 설계 | 순차 공개 예정 |
+| **Week 03** | Module 1 | 정밀 측정 · GD&T 기하공차 · 3D 광학스캔 | [`ko/week3/`](./ko/week3/) |
+| **Week 04** | Module 2 | 주조(Casting) 공정 & 응고 역학 | [`ko/week4/`](./ko/week4/) |
+| **Week 05** | Module 2 | 소성가공 I — 단조 · 압연 · 압출 · 인발 | [`ko/week5/`](./ko/week5/) |
+| **Week 06** | Module 2 | 소성가공 II — 판금가공 & 플라스틱 사출성형 | [`ko/week6/`](./ko/week6/) |
+| **Week 07** | Module 2 | 적층제조 (3D 프린팅) & DfAM 설계 | [`ko/week7/`](./ko/week7/) |
 | **Week 08** | — | 중간고사 & 공정설계 프로젝트 킥오프 | — |
 | **Week 09** | Module 3 | 절삭 이론 & 공구수명·경제성 최적화 | 순차 공개 예정 |
 | **Week 10** | Module 3 | 선반(Lathe) 및 구멍가공 | 순차 공개 예정 |
@@ -58,7 +58,11 @@ flowchart LR
 | :---: | :---: | :--- | :--- |
 | **Week 01** | Module 1 | 2027 Manufacturing Fundamentals, Safety & DFM Lab | [`en/week1/`](./en/week1/) |
 | **Week 02** | Module 1 | Engineering Materials, Heat & Surface Treatment | [`en/week2/`](./en/week2/) |
-| **Week 03–07** | M1–M2 | Metrology/GD&T, Casting, Bulk/Sheet Forming, Injection, AM/DfAM | Coming soon |
+| **Week 03** | Module 1 | Precision Metrology, GD&T & 3D Optical Scan | [`en/week3/`](./en/week3/) |
+| **Week 04** | Module 2 | Casting Processes & Solidification | [`en/week4/`](./en/week4/) |
+| **Week 05** | Module 2 | Bulk Forming — Forging, Rolling, Extrusion | [`en/week5/`](./en/week5/) |
+| **Week 06** | Module 2 | Sheet Metal & Injection Molding | [`en/week6/`](./en/week6/) |
+| **Week 07** | Module 2 | Additive Manufacturing & DfAM | [`en/week7/`](./en/week7/) |
 | **Week 08** | — | Midterm Exam & Capstone Kick-off | — |
 | **Week 09–14** | M3–M4 | Machining Theory, Lathe, Milling/Gears, CNC/CAM, Welding, AI Inspection | Coming soon |
 | **Week 15** | — | Final Exam & Course Wrap-up | — |
@@ -88,10 +92,15 @@ bio-manufacturing/
 │   ├── lab_report_template_ko.md      ← KO Lab Report (with AI Attribution & Verification)
 │   ├── lab_report_template_en.md      ← EN Lab Report (with AI Attribution & Verification)
 │   └── process_sheet_template_ko.md   ← Capstone Process Sheet (OP 10–40) & DFM 5-Item Form
-├── classroom/                         ← GitHub Classroom Starter Kit (Private Autograding)
+├── classroom/                         ← GitHub Classroom Starter Kit (Private Autograding, Weeks 1–7)
 │   ├── README.md                      ← 5-Minute Instructor Setup Guide
 │   ├── week01_breakeven/              ← Week 01 Skeleton + pytest Autograder
-│   └── week02_material_matrix/        ← Week 02 Skeleton + pytest Autograder
+│   ├── week02_material_matrix/        ← Week 02 Skeleton + pytest Autograder
+│   ├── week03_tolerance_spc/          ← Week 03 Skeleton + pytest Autograder
+│   ├── week04_casting_riser/          ← Week 04 Skeleton + pytest Autograder
+│   ├── week05_bulk_forming/           ← Week 05 Skeleton + pytest Autograder
+│   ├── week06_sheet_injection/        ← Week 06 Skeleton + pytest Autograder
+│   └── week07_am_dfam/                ← Week 07 Skeleton + pytest Autograder
 ├── ko/                                ← Korean Content
 │   ├── README.md
 │   ├── 실습_환경_설정_가이드.md
@@ -111,4 +120,5 @@ bio-manufacturing/
 *© 2027 Bioindustrial Mechanical Technology (`생물산업기계공작법`) — Jeonbuk National University*
 
 ## 📝 변경 이력 (Changelog)
+- **2026-12-24** [[유동수 (Dongsoo Ryu)](mailto:ryudongsoo@jbnu.ac.kr)] feat: 3~7주차 GitHub Classroom `pytest` 스타터 키트 5종 추가(`week03_tolerance_spc`~`week07_am_dfam`), 전 주차(`1~7주`) 제출 방식 통일 및 CI 확장
 - **2026-12-24 06:02:30** [[유동수 (Dongsoo Ryu)](mailto:ryudongsoo@jbnu.ac.kr)] init: 생물산업기계공작법 하이브리드 GitHub 저장소 구축 (Classroom 키트 + 1·2주차 한·영 실습)
